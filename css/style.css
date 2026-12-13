@@ -130,7 +130,7 @@ h5{
     text-underline-offset: 4px;
 }
 
-/* Tela de clínica */
+/* Seção de clínica */
 
 #clinica {
     padding: 80px;
@@ -170,6 +170,24 @@ h5{
     color: #ff725e;
     padding: 16px 32px;
     text-underline-offset: 4px;
+}
+
+/* Seção de Farmácia */
+
+#farmacia {
+    padding: 64px 80px;
+    text-align: center;
+}
+
+#farmacia .img-secoes {
+    margin: 0 auto 32px;
+    display: block;
+}
+
+.paragrafo3 {
+    line-height: 150%;
+    max-width: 950px;
+    margin: 0 auto;
 }
 
 
