@@ -1,0 +1,412 @@
+/* 1. Configuração de reset (Zera margem, espaçamento, borda) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* border: solid aqua 1px; */
+}
+
+body {
+    /* background-color: blue; */
+    color: #263138;
+    padding-top: 70px;
+    /* Espaçamento superior */
+
+    font-family: 'montserrat', sans-serif;
+    width: 100%;
+    font-size: 20px;
+}
+
+/* 2. Configurações do MENU */
+
+.menu {
+    background-color: #ff9b6c;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+
+    padding: 24px 80px;
+    width: 100vw;
+}
+
+/* Configuração do Menu de Navegação */
+
+#nav-menu ul {
+    display: flex;
+    list-style: none;
+    gap: 32px;
+    padding: 0;
+}
+
+#nav-menu a {
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3;
+    /* Transição de uma cor para outra */
+}
+
+#nav-menu a:hover {
+    color: #fc3b21;
+}
+
+/* 3. Configurações do Main - Conteúdo Principal*/
+
+#container-principal{
+    display: flex;
+    flex-direction: column;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+/* Tela de Início */
+#inicio {
+    min-height: 100vh;
+    /* Ocupa no minimo de 100% da altura da viewpoint */
+    position: relative;
+    padding: 80px;
+
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+/* Adiciona imagem decorativa como pseudo-elemento */
+#inicio::before{
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    width: 100vw;
+    height: 300px;
+
+    background-image: url('../img/shape.svg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom center;
+    z-index: -10;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.img-secoes{
+    width: 100%;
+    max-width: 600px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5{
+    font-weight: 600;
+    font-size: 40px;
+    margin-bottom: 32px;
+}
+
+.paragrafo1{
+    line-height: 150%;
+    margin-bottom: 64px;
+}
+
+.botao1{
+    background-color: #ff9a6c;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: 600;
+    padding: 16px 32px;
+    margin: 0 16px 16px 0;  /* superior - direita - inferior - esquerda */
+    text-decoration: none;
+}
+
+.botao-transparente1{
+    background-color: transparent;
+    color: #ff725e;
+    padding: 16px 32px;
+    text-underline-offset: 4px;
+}
+
+/* Seção de clínica */
+
+#clinica {
+    padding: 80px;
+    display: flex;
+    align-items: center;
+    gap: 64px;
+    min-height: 110vh;
+}
+
+.paragrafo2 {
+    line-height: 150%;
+    margin-bottom: 24px;
+}
+
+.lista-clinica {
+    line-height: 150%;
+    padding-left: 20px;
+    margin-bottom: 48px;
+}
+
+.lista-clinica li {
+    margin-bottom: 12px;
+}
+
+.botao2 {
+    background-color: #ff9a6c;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: 600;
+    padding: 16px 32px;
+    margin: 0 16px 16px 0;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.botao-transparente2 {
+    background-color: transparent;
+    color: #ff725e;
+    padding: 16px 32px;
+    text-underline-offset: 4px;
+}
+
+/* Seção de Farmácia */
+
+#farmacia {
+    padding: 64px 80px;
+    text-align: center;
+}
+
+#farmacia .img-secoes {
+    margin: 0 auto 32px;
+    display: block;
+}
+
+.paragrafo3 {
+    line-height: 150%;
+    max-width: 950px;
+    margin: 0 auto;
+    font-family: 'montserrat', sans-serif;
+}
+
+/* Seção de Contato */
+
+#contato {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  padding: 80px 80px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.img-contato {
+  width: 480px;
+  max-width: 100%;
+  height: auto;
+}
+
+#contato > div {
+  width: 100%;
+  max-width: 400px;
+  font-family: 'montserrat', sans-serif;
+}
+
+#contato h4 {
+  font-size: 32px;
+  font-weight: 600;
+  color: #263138;
+  margin-bottom: 24px;
+}
+
+.form-contato {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-contato label {
+  font-size: 16px;
+  font-weight: 400;
+  color: #263138;
+  margin-bottom: 8px;
+}
+
+.form-contato input,
+.form-contato textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #263138;
+  margin-bottom: 16px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.form-contato input::placeholder,
+.form-contato textarea::placeholder {
+  color: #9e9e9e;
+}
+
+.form-contato input:focus,
+.form-contato textarea:focus {
+  border-color: #ff9a6c;
+}
+
+.form-contato button {
+  align-self: flex-start;
+  background-color: #ff9a6c;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 14px 36px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background-color 0.2s;
+}
+
+.form-contato button:hover {
+  background-color: #f38452;
+}
+
+/* Seção dúvidas */
+
+#duvidas {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 85px;
+    padding: 80px 80px 90px;
+}
+
+#duvidas img {
+    width: 480px;
+    max-width: 100%;
+    height: auto;
+}
+
+#duvidas .texto {
+    width: 100%;
+    max-width: 650px;
+}
+
+#duvidas h2 {
+    font-size: 32px;
+    font-weight: 600;
+    color: #263138;
+    margin-bottom: 32px;
+}
+
+#duvidas details {
+    border: 2px solid #ff7863;
+    border-radius: 8px;
+    margin-bottom: 14px;
+}
+
+#duvidas summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 22px 28px 22px 26px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #263138;
+    list-style: none;
+    cursor: pointer;
+}
+
+#duvidas summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Setinha desenhada com bordas */
+#duvidas summary::after {
+    content: "";
+    flex-shrink: 0;
+    width: 10px;
+    height: 10px;
+    border-right: 2px solid #ff7863;
+    border-bottom: 2px solid #ff7863;
+    transform: translateY(-3px) rotate(45deg);
+    transition: transform 0.3s;
+}
+
+#duvidas details[open] summary::after {
+    transform: translateY(2px) rotate(225deg);
+}
+
+#duvidas details p {
+    padding: 0 26px 22px;
+    font-size: 16px;
+    line-height: 150%;
+    color: #263138;
+}
+
+#duvidas details a {
+    color: #ff7863;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+
+/* 4.Configurações do Rodapé */
+
+#rodape{
+    background-color: rgba(255, 152, 108, 0.25);
+    
+    padding: 64px 80px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+}
+
+#rodape .links-secoes{
+    font-weight: 600;
+}
+
+#rodape nav a,
+#rodape p{
+    color: #263138;
+    display: block;
+    margin-top: 16px;
+    text-decoration: none;
+    font-weight: normal;
+}
+
+#rodape nav {
+    list-style: none;
+}
+
+#rodape p a{
+    color: #FE5034;
+    text-decoration: none;
+}
+
+/* Configurações de layout */
+#copyright{
+    background-color: #263138;
+    color: #ffffff;
+    display: flex;
+    padding: 24px;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+#copyright a{
+    color: #ff9b6c;
+    text-decoration: none;
+    padding: 0 10px;
+}
